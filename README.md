@@ -20,10 +20,7 @@ powered by the OpenWeatherMap API, and styled with a modern glassmorphism UI.
 - **JavaScript**: Fetch API for data retrieval, Geolocation API for location.
 - **OpenWeatherMap API**: Weather data provider.
 
-## live Demo 
-[click here for try](https://abdallaskar.github.io/Weather_today/)
-## youtube video
-[Click here to watch vedio](https://youtu.be/jzM1DEQOM8g)
+
 
 ## Screenshots
 ![Weather Dashboard](screenshot/Screenshot6.jpg)
@@ -31,5 +28,5 @@ powered by the OpenWeatherMap API, and styled with a modern glassmorphism UI.
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/abdallaskar/Weather_today
+  
 
